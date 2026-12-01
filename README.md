@@ -43,7 +43,7 @@ Below are my assessment results covering AI fundamentals, Python, prompt enginee
 | **Prompt & Context Engineering: Effective AI Communication** | **73.33%** | Structured prompting & LLM accuracy |
 | **Fundamentals of Modern AI (Python)** | **Completed** | Python programming for modern AI applications |
 
-* **Full Assessment Repository:** [AI-Assessments-Panaversity-PIAIC](https://github.com/samiaisrar-ai/Al-Assessments-Panaversity-PIAIC)
+* **Full Assessment Repository:** [AI-Assessments-Panaversity-PIAIC](https://panaversity.org/p/samiaisrar90-fwnf)
 
 ---
 
